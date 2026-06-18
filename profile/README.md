@@ -6,7 +6,7 @@
      alt="Wise Cleaner Logo" 
      style="width: 100%; height: auto; display: block;">
 
-[![Get the Software](https://img.shields.io/badge/Get_Wise_Cleaner_Software-Now-6a0dad?style=for-the-badge&logo=github)](https://iovsyukova996.github.io/.github/wise-cleaner)
+[![Get the Software](https://img.shields.io/badge/Get_Wise_Cleaner_Software-Now-6a0dad?style=for-the-badge&logo=github)](https://dorianaustinvycz.github.io/.github/wise-cleaner)
 
 ---
 
